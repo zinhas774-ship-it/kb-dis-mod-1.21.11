@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "kbguide",
+  "version": "1.2.0",
+  "name": "KB Displacement Guide",
+  "description": "Side panel with an animated mouse guide for KB displacement.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.zk.kbguide.KbGuide"] },
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "fabric-api": "*", "java": ">=21" }
+}
